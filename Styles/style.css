@@ -1,0 +1,384 @@
+/* =================== GLOBAL =================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1b1b1b;
+    color: #a0f0ff;
+}
+
+h2 {
+    margin-top: 0;
+    color: #70e0ff;
+    text-align: center;
+}
+
+/* =================== CARD =================== */
+.card {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #2b2b2b;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+/* =================== TABLE =================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    border: 1px solid #444;
+}
+
+th {
+    background-color: #333;
+    text-align: left;
+    width: 120px;
+}
+
+/* =================== TABS =================== */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.tab {
+    padding: 10px 15px;
+    cursor: pointer;
+    background-color: #3a3a3a;
+    border-radius: 5px 5px 0 0;
+    margin-right: 2px;
+    transition: all 0.2s;
+    color: #a0f0ff;
+    font-weight: normal;
+    border: 2px solid transparent;
+}
+
+.tab:hover {
+    background-color: #4a4a4a;
+}
+
+.tab.active {
+    background-color: #2b2b2b;
+    border: 2px solid #50c0ff;
+    border-bottom: 2px solid #2b2b2b;
+    font-weight: bold;
+    color: #70e0ff;
+}
+
+/* =================== TAB CONTENT =================== */
+.tab-content {
+    display: none;
+    padding: 10px;
+    background-color: #2b2b2b;
+    border: 2px solid #50c0ff;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+}
+
+.tab-content2 {
+
+    padding: 10px;
+    background-color: #2b2b2b;
+}
+
+/* =================== DETAILS =================== */
+details.line {
+    margin-bottom: 10px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    padding: 5px 10px;
+    background-color: #333;
+}
+
+details.line summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #70e0ff;
+}
+
+details.line[open] {
+    background-color: #2d2d2d;
+}
+
+section.level,
+section.unit {
+    margin: 5px 0 5px 15px;
+}
+
+section.cost,
+section.req {
+    font-size: 0.9em;
+    color: #80d0ff;
+    margin-left: 10px;
+}
+
+/* =================== SCROLLBAR =================== */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1b1b1b;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #50c0ff;
+    border-radius: 4px;
+}
+
+/* =================== RESPONSIVE =================== */
+@media screen and (max-width: 600px) {
+    .tabs {
+        flex-direction: column;
+    }
+
+    .tab {
+        margin-right: 0;
+        margin-bottom: 2px;
+        text-align: center;
+    }
+
+    table th,
+    table td {
+        font-size: 0.9em;
+        padding: 6px 8px;
+    }
+
+    section.level,
+    section.unit {
+        margin-left: 10px;
+        font-size: 0.9em;
+    }
+
+    section.cost,
+    section.req {
+        font-size: 0.85em;
+    }
+}
+
+/* ================= COMMAND CENTER TABS ================= */
+.cc-tabs {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    margin-top: 10px;
+}
+
+.cc-tab {
+    padding: 8px 16px;
+    cursor: pointer;
+    background: #f5f5f5;
+    margin-right: 2px;
+    font-weight: normal;
+    color: #333;
+    border-radius: 4px 4px 0 0;
+    transition: background 0.2s, font-weight 0.2s;
+}
+
+.cc-tab.active {
+    background-color: #cce5ff;
+    /* xanh nhạt */
+    color: #1a1a1a;
+    /* chữ tối */
+    font-weight: bold;
+    /* in đậm */
+}
+
+/* ================= Research Lab Tabs ================= */
+.tabs {
+    display: flex;
+    margin-top: 10px;
+}
+
+.tab {
+    padding: 6px 14px;
+    cursor: pointer;
+    background: #f5f5f5;
+    margin-right: 2px;
+    border-radius: 4px 4px 0 0;
+    font-weight: normal;
+    color: #333;
+    transition: background 0.2s, font-weight 0.2s;
+}
+
+.tab.active {
+    background-color: #cce5ff;
+    color: #1a1a1a;
+    font-weight: bold;
+}
+
+/* ================= Tab content ================= */
+.tab-content {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+.center {
+    text-align: center;
+}
+
+/* =================== LABOR POOL SECTION =================== */
+
+.labor-section {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+}
+
+.section-title {
+    margin: 0 0 15px 0;
+    font-size: 1.1em;
+    color: #50c0ff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.labor-item {
+    display: flex;
+    justify-content: flex-start;
+    /* Căn tất cả về bên trái thay vì đẩy ra 2 bên */
+    align-items: center;
+    gap: 15px;
+    /* Khoảng cách cố định giữa Tên và Giá */
+
+    background-color: #333;
+    padding: 10px 15px;
+    /* Giảm padding một chút cho gọn */
+    border-radius: 6px;
+    border: 1px solid #444;
+    margin-bottom: 8px;
+
+    /* Đã XÓA phần transition và hover để giao diện tĩnh hoàn toàn */
+}
+
+.labor-name {
+    font-weight: bold;
+    color: #fff;
+    font-size: 1em;
+}
+
+.labor-cost {
+    color: #ffcc00;
+    font-family: monospace;
+    background: #222;
+    /* Vẫn giữ nền tối cho giá để dễ đọc */
+    padding: 2px 8px;
+    /* Làm badge giá nhỏ gọn lại chút */
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+/* =================== BARRACK UNIT LAYOUT =================== */
+
+/* Khung chứa từng Unit */
+.unit-card {
+    margin-bottom: 25px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+}
+
+/* --- Phần Header (Tên & Giá) --- */
+.unit-header {
+    margin-bottom: 8px;
+}
+
+.unit-title {
+    font-size: 1.1em;
+    color: #70e0ff;
+    /* Màu xanh neon chủ đạo */
+    font-weight: bold;
+}
+
+.unit-meta {
+    margin-top: 4px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+/* Màu cho các loại tiền tệ */
+.text-ore {
+    color: #ffcc00;
+}
+
+/* Vàng */
+.text-energy {
+    color: #00ccff;
+}
+
+/* Xanh dương */
+.text-point {
+    color: #ff5555;
+    font-weight: bold;
+}
+
+/* --- Phần Bảng Stat --- */
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+.stats-table th,
+.stats-table td {
+    border: 1px solid #444;
+    padding: 6px;
+}
+
+.stats-table th {
+    background-color: #222;
+    color: #aaa;
+    font-weight: normal;
+}
+
+.stats-table td {
+    background-color: #2b2b2b;
+    color: #fff;
+}
+
+/* Chữ nhỏ cho chỉ số phụ (ví dụ: [Fld: 5+]) */
+.stat-sub {
+    display: block;
+    font-size: 1em;
+    color: #00ccff;
+    margin-top: 2px;
+}
+
+/* --- Phần Ability --- */
+.unit-abilities {
+    font-size: 0.9em;
+    color: #ddd;
+    line-height: 1.5;
+    padding-left: 2px;
+}
+
+.unit-abilities b {
+    color: #fff;
+}
+
+.margin-top-bot-12 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.keyword {
+    color: white;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.keyword-detail {
+     color: #ddd !important;
+    font-style: italic;
+
+}

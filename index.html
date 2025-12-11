@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research Lab</title>
+    <link rel="stylesheet" href="Styles/style.css">
+</head>
+
+<body>
+
+    <!-- =================== COMMAND CENTER =================== -->
+    <div class="card">
+        <h2>Command Center</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Nhà chính quản lý các yêu cầu nâng cấp và mở khóa các tòa nhà khác.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>450 Ore, 100 Energy, 100 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Không</td>
+            </tr>
+        </table>
+
+        <!-- COMMAND CENTER CHROME-STYLE TABS -->
+        <div class="cc-tabs">
+            <div class="cc-tab active" id="cc-tab1" onclick="showCommandCenterLevel(1)">Level 2</div>
+            <div class="cc-tab" id="cc-tab2" onclick="showCommandCenterLevel(2)">Level 3</div>
+            <div class="cc-tab" id="cc-tab3" onclick="showCommandCenterLevel(3)">Level 4</div>
+            <div class="cc-tab" id="cc-tab4" onclick="showCommandCenterLevel(4)">Level 5</div>
+            <!-- <div class="cc-tab" id="cc-tab5" onclick="showCommandCenterLevel(5)">Level </div> -->
+        </div>
+
+        <!-- COMMAND CENTER CONTENT -->
+        <div class="tab-content" id="content-cc-level1" style="display:none;">
+
+            <p>Chi phí nâng cấp: 350 Ore, 150 Energy, 100 Workforce </p>
+
+
+        </div>
+        <div class="tab-content" id="content-cc-level2" style="display:none;">
+            <p>Chi phí nâng cấp: 400 Ore, 200 Energy, 150 Workforce</p>
+        </div>
+        <div class="tab-content" id="content-cc-level3" style="display:none;">
+            <p>Chi phí nâng cấp: 500 Ore, 300 Energy, 220 Workforce</p>
+        </div>
+        <div class="tab-content" id="content-cc-level4" style="display:none;">
+            <p>Chi phí nâng cấp: 700 Ore, 500 Energy, 350 Workforce</p>
+        </div>
+        <!-- <div class="tab-content" id="content-cc-level5" style="display:none;">
+            <p>Command Center Level 5: Mở khóa tất cả nâng cấp và các đơn vị Tier 5.</p>
+        </div> -->
+    </div>
+    <!-- =================== END COMMAND CENTER =================== -->
+
+    <!-- =================== RESEARCH LAB =================== -->
+    <div class="card">
+        <h2>Research Lab</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Nghiên cứu công nghệ, mở khóa nâng cấp và đơn vị quân sự.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>250 Ore, 20 Energy, 12 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Command Center level 1</td>
+            </tr>
+        </table>
+
+        <!-- TAB LIST -->
+        <div class="tabs">
+            <div class="tab active" id="tab-mining" onclick="showTab('mining')">Mining Hub</div>
+            <div class="tab" id="tab-fusion" onclick="showTab('fusion')">Fusion Plant</div>
+            <div class="tab" id="tab-workhall" onclick="showTab('workhall')">Work Hall</div>
+            <div class="tab" id="tab-barrack" onclick="showTab('barrack')">Barrack</div>
+            <div class="tab" id="tab-vehicle" onclick="showTab('vehicle')">Vehicle Foundry</div>
+            <div class="tab" id="tab-aero" onclick="showTab('aero')">Aero-Space Command</div>
+        </div>
+
+        <!-- ---------------- Mining Hub ---------------- -->
+        <div class="tab-content" id="content-mining">
+            <details class="line">
+                <summary><b>Production Boost</b></summary>
+                <section class="level"><b>Level 1</b> Total 80 Ore / Mine Phase
+                    <section class="cost">Cost: 200 Ore, 60 Energy, 40 Workforce</section>
+                </section>
+                <section class="level"><b>Level 2</b> Total 120 Ore / Mine Phase
+                    <section class="cost">Cost: 350 Ore, 110 Energy, 40 Workforce</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 170 Ore / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 850 Ore, 160 Energy, 80 Workforce</section>
+                </section>
+                <section class="level"><b>Level 4</b> Total 240 Ore / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 160 Ore, 250 Energy, 120 Workforce</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 340 Ore / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 300 Ore, 350 Energy, 150 Workforce</section>
+                </section>
+            </details>
+
+            <details class="line">
+                <summary><b>Power Saving</b></summary>
+                <section class="level"><b>Level 1</b> Consume 90 Energy / Mine Phase
+                    <section class="cost">Cost: 150 Ore, 60 Energy, 30 Workforce</section>
+                </section>
+                <section class="level"><b>Level 2</b> Consume 75 / Mine Phase
+                    <section class="cost">Cost: 300 Ore, 110 Energy, 60 Workforce</section>
+                </section>
+                <section class="level"><b>Level 3</b> Consume 55 / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 550 Ore, 160 Energy, 90 Workforce</section>
+                </section>
+                <section class="level"><b>Level 4</b> Consume 30 / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 900 Ore, 250 Energy, 120 Workforce</section>
+                </section>
+                <section class="level"><b>Level 3</b> Consume 0 / Mine Phase
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 1500 Ore, 350 Energy, 160 Workforce</section>
+                </section>
+            </details>
+        </div>
+
+        <!-- ---------------- Fusion Plant ---------------- -->
+        <div class="tab-content" id="content-fusion" style="display:none;">
+            <details class="line">
+                <summary><b>Production Boost</b></summary>
+                <section class="level"><b>Level 1</b> Total 260 Energy / Mine phase
+                    <section class="cost">Cost: 260 Ore, 50 Workforce</section>
+                </section>
+                <section class="level"><b>Level 2</b> Total 420 Energy / Mine phase
+                    <section class="cost">Cost: 420 Ore, 80 Workforce</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 600 Energy / Mine phase
+                    <section class="req">Requires: Research Lab Level 3</section>
+                    <section class="cost">Cost: 600 Ore, 110 Workforce</section>
+                </section>
+                <section class="level"><b>Level 4</b> Total 800 Energy / Mine phase
+                    <section class="req">Requires: Research Lab Level 3</section>
+                    <section class="cost">Cost: 800 Ore, 150 Workforce</section>
+                </section>
+                <section class="level"><b>Level 5</b> Total 1150 Energy / Mine phase
+                    <section class="req">Requires: Research Lab Level 3</section>
+                    <section class="cost">Cost: 1000 Ore, 250 Workforce</section>
+                </section>
+            </details>
+        </div>
+
+        <!-- ---------------- Work Hall ---------------- -->
+        <div class="tab-content" id="content-workhall" style="display:none;">
+            <details class="line">
+                <summary><b>Workforce Expansion</b></summary>
+                <section class="level"><b>Level 1</b> Total 80 Workforce limit
+                    <section class="cost">Cost: 30 Ore, 20 Energy</section>
+                </section>
+                <section class="level"><b>Level 2</b> Total 100 Workforce limit
+                    <section class="cost">Cost: 60 Ore, 45 Energy</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 120 Workforce limit
+                    <section class="req">Requires: Command Center Level 3</section>
+                    <section class="cost">Cost: 120 Ore, 90 Energy</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 150 Workforce limit
+                    <section class="req">Requires: Command Center Level 4</section>
+                    <section class="cost">Cost: 240 Ore, 200 Energy</section>
+                </section>
+                <section class="level"><b>Level 3</b> Total 200 Workforce limit
+                    <section class="req">Requires: Command Center Level 5</section>
+                    <section class="cost">Cost: 500 Ore, 400 Energy</section>
+                </section>
+            </details>
+        </div>
+
+        <!-- ---------------- Barrack ---------------- -->
+        <div class="tab-content" id="content-barrack" style="display:none;">
+            <table>
+                <tr>
+                    <th>TIER </th>
+                    <th>UNIT</th>
+                    <th>ORE COST</th>
+                    <th>ENERGY COST</th>
+                </tr>
+                <tr>
+                    <td> 2 </td>
+                    <td>Heavy Infantry</td>
+                    <td> 1.400 </td>
+                    <td>600 </td>
+                </tr>
+                <tr>
+                    <td> 2 </td>
+                    <td>Specter </td>
+                    <td> 900 </td>
+                    <td>1.200 </td>
+                </tr>
+                <tr>
+                    <td> 3 </td>
+                    <td>Havok </td>
+                    <td> 3.800 </td>
+                    <td>2.200 </td>
+                </tr>
+                <tr>
+                    <td> 4 </td>
+                    <td> Raptor </td>
+                    <td>7.500 </td>
+                    <td> 9.000 </td>
+
+                </tr>
+                <tr>
+                    <td> 5 </td>
+                    <td>Super Soldier </td>
+                    <td> 22.000 </td>
+                    <td>18.000 </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- ---------------- Vehicle Foundry ---------------- -->
+        <div class="tab-content" id="content-vehicle" style="display:none;">
+            COMMING SOON
+            <!-- <details class="line">
+                <summary><b>Tier 1</b></summary>
+                <section class="unit"><b>Hammer Head</b> - tự có, 1 cycle</section>
+            </details>
+            <details class="line">
+                <summary><b>Tier 2</b></summary>
+                <section class="unit"><b>Executioner</b><br>UnLk: 80 Ore, 40 Energy, 3 Workforce; Command Center Level
+                    2; Production: 2 cycles</section>
+            </details> -->
+        </div>
+
+        <!-- ---------------- Aero-Space Command ---------------- -->
+        <div class="tab-content" id="content-aero" style="display:none;">
+            COMMING SOON
+            <!-- <details class="line">
+                <summary><b>Tier 1</b></summary>
+                <section class="unit"><b>Raven</b> - tự có, 1 cycle</section>
+            </details>
+            <details class="line">
+                <summary><b>Tier 2</b></summary>
+                <section class="unit"><b>Hellfire Bomber</b><br>UnLk: 80 Ore, 50 Energy, 3 Workforce; Command Center
+                    Level 2; Production: 2 cycles</section>
+            </details> -->
+        </div>
+
+    </div>
+
+    <!-- =================== MINING HUB =================== -->
+    <div class="card">
+        <h2> MINING HUB </h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Mỏ khai thác Ore .</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>200 Ore, 100 Energy, 20 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Không</td>
+            </tr>
+            <tr>
+                <th>Sản lượng</th>
+                <td>50 / 80 / 120 / 170 / 240 / 340 Ore </td>
+            </tr>
+            <tr>
+                <th>Tiêu hao năng lượng</th>
+                <td>100 / 90 / 75 / 55 / 30 / 0 Energy</td>
+            </tr>
+        </table>
+
+
+    </div>
+    <!-- =================== MINING HUB =================== -->
+
+    <!-- =================== FUSION PLANT =================== -->
+    <div class="card">
+        <h2> FUSION PLANT </h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Công trình sản xuát năng lượng.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>300 Ore, 80 Energy, 20 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Không</td>
+            </tr>
+            <tr>
+                <th>Sản lượng</th>
+                <td>120 / 260 / 420 / 600 / 800 / 1150 / Energy </td>
+            </tr>
+        </table>
+
+
+    </div>
+    <!-- =================== FUSION PLANT  =================== -->
+
+    <!-- =================== WORK HALL =================== -->
+    <div class="card">
+        <h2>WORK HALL</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Tạo ra nô lệ, nhân công và tăng sức chứa.</td>
+            </tr>
+
+            <tr>
+                <th>Chi phí xây</th>
+                <td>500 Ore, 100 Energy, 20 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Không</td>
+            </tr>
+            <tr>
+                <th>Sức chứa</th>
+                <td>50 / 80 / 120 / 150 / 200 Workforce</td>
+            </tr>
+        </table>
+        <div class="labor-section">
+            <h3 class="section-title">Labor Pool</h3>
+            <div class="labor-item">
+                <span class="labor-name">Worker</span>
+                <span class="labor-cost">50 Ore</span>
+            </div>
+        </div>
+
+
+
+    </div>
+    <!-- =================== END WORK HALL =================== -->
+
+    <!-- =================== ARMORY =================== -->
+    <div class="card">
+        <h2>ARMORY</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Trung tâm nghiên cứu và nâng cấp trang bị, giúp tăng cường hỏa lực vàphòng thủ cho quân đội.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>400 Ore, 200 Energy, 30 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Command Center level 1</td>
+            </tr>
+        </table>
+
+
+    </div>
+
+    <!-- =================== BARRACKS =================== -->
+    <div class="card">
+        <h2>BARRACKS</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Cơ sở huấn luyện quân sự, nơi đào tạo các đơn vị bộ binh từ cơ bản đến siêu chiến binh</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>300 Ore, 50 Energy, 20 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Command Center level 1</td>
+            </tr>
+        </table>
+        <div>
+            <details class="line">
+                <summary> <b>UNIT RECRUIT </b></summary>
+
+                <div class="tab-content2" id="content-barrack">
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 1: SOLDIER</div>
+
+                            <div class="margin-top-bot-12">
+                                <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry </span>
+                            </div>
+
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">50 Ore</span>, <span class="text-energy">0 Energy</span>
+                                | Point: <span class="text-point">20</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>4+</td>
+                                <td>2</td>
+                                <td>12</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+
+                            <b>Grenade Wargear :</b> <br>
+                            - Luôn được +1 Frag Grenade khi vừa vào trận <br>
+                            - Có thể vừa bắn vừa dùng Grenade
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 1: SCOUT</div>
+                            <div class="margin-top-bot-12">
+                                <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry, stealth
+                                </span>
+                            </div>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">40 Ore</span>, <span class="text-energy">15 Energy</span>
+                                | Point: <span class="text-point">30</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td>4+</td>
+                                <td>1</td>
+                                <td>10</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b> Evasive:</b> <br> - Khi bị Charge, bắn trả 1 phát (Hit 4+) rồi nhận ngay 3 Move để di
+                            chuyển
+                            né tránh (1 lần/Round). <br> <br>
+                            <b> Sabotage:</b> <br> - Đặt bom tại line đang đứng. Địch bước vào chịu D6+2 Mortal Wound.
+                            Không
+                            thể bắn khi đã đặt bom và ngược lại <br> <br>
+                            <b> Spotter:</b> <br>
+                            - Nếu đứng yên, chọn 1 mục tiêu địch trong tầm nhìn làm Spotted Target <br>
+                            - Cho đến Activation tiếp theo của Unit này, Friendly Unit bắn vào Spotted Target được
+                            re-roll hit roll.
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 2: HEAVY INFANTRY</div>
+                            <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry, FNP 6+
+                            </span>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">150 Ore</span>, <span class="text-energy">20 Energy</span>
+                                | Point: <span class="text-point">60</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>3+ <span class="stat-sub">[Fld: 5+]</span></td>
+                                <td>2</td>
+                                <td>25</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b> Guardian:</b> Kẻ địch khi Melee/Charge vào bất kỳ mục tiêu nào cùng Line phải đánh
+                            Heavy Infantry trước.<br>
+
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 2: SPECTER</div>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">70 Ore</span>, <span class="text-energy">120 Energy</span>
+                                | Point: <span class="text-point">70</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>4+ <span class="stat-sub">[Fld: 5+]</span></td>
+                                <td>2</td>
+                                <td>18</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b> Deadshot:</b> <br> - Bỏ qua Screening khi bắn .<br> <br>
+                            <b> Phase Transposition:</b> <br> - 1 lần/Round, khi bị tấn công, có thể đổi chỗ với 1
+                            friendly unit ở
+                            Cùng Zone hoặc Contact Zone.<br>
+
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 3: HAVOK</div>
+                            <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry
+                            </span>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">200 Ore</span>, <span class="text-energy">50 Energy</span>
+                                | Point: <span class="text-point">80</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>3+</td>
+                                <td>1</td>
+                                <td>22</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b> Stabilized:</b> <br> - Loại bỏ keyword heavy khỏi mọi range weapon mà Unit trang
+                            bị.<br><br>
+                            <b> Titan Hunter:</b><br> - Reroll Hit/Damage khi bắn mục tiêu >12W.
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 4: RAPTOR</div>
+                            <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry, fly,
+                                deepstrike
+                            </span>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">120 Ore</span>, <span class="text-energy">250 Energy</span>
+                                | Point: <span class="text-point">100</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td>3+ <span class="stat-sub">[Fld: 5++]</span></td>
+                                <td>2</td>
+                                <td>20</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b>Jump Pack:</b> <br> - Di chuyển/Charge xuyên qua địa hình và Unit khác. Có thể Charge
+                            xuyên qua
+                            Frontline địch. <br>
+                            <br>
+                            <b> Hakai Impact:</b><br> - Ngay khi Charge thành công, gây D6 Mortal Wounds trước khi
+                            melee.<br>
+
+                        </div>
+                    </div>
+
+                    <div class="unit-card">
+                        <div class="unit-header">
+                            <div class="unit-title">Tier 5: SUPER SOLDIER</div>
+                            <span class="keyword"> Keyword: </span> <span class="keyword-detail"> Infantry,
+                                deepstrike
+                            </span>
+                            <div class="unit-meta">
+                                Cost: <span class="text-ore">400 Ore</span>, <span class="text-energy">400 Energy</span>
+                                | Point: <span class="text-point">250</span>
+                            </div>
+                        </div>
+
+                        <table class="stats-table">
+                            <tr>
+                                <th>M</th>
+                                <th>Sv</th>
+                                <th>Lk</th>
+                                <th>W</th>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td>2+ <span class="stat-sub">[Fld: 4++]</span></td>
+                                <td>3</td>
+                                <td>40</td>
+                            </tr>
+                        </table>
+
+                        <div class="unit-abilities">
+                            <b>Abilities:</b><br>
+                            <b> Nanomachine :</b><br> - Hồi 1 Wound sau khi kết thúc lượt kích hoạt.<br><br>
+                            <b> Battle Fury:</b><br> - Với mỗi kẻ địch bị khóa, chọn 1 vũ khí melee và +1 vào A của vũ
+                            khí
+                            đó .<br><br>
+                            <b>Assault Weaponry:</b><br> - Mọi range weapon của unit này có Assault keyword<br>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </details>
+        </div>
+
+
+    </div>
+    <!-- =================== END BARRACKS =================== -->
+
+
+    <!-- =================== VELHICLE FACTORY =================== -->
+    <div class="card">
+        <h2> VELHICLE FACTORY</h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Nhà chính quản lý các yêu cầu nâng cấp và mở khóa các tòa nhà khác.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>800 Ore, 300 Energy, 50 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Command Center level 2</td>
+            </tr>
+        </table>
+
+
+    </div>
+    <!-- =================== END  VELHICLE FACTORY =================== -->
+
+    <!-- =================== NAVAL PORT =================== -->
+    <div class="card">
+        <h2> NAVAL PORT </h2>
+        <table>
+            <tr>
+                <th>Mô tả</th>
+                <td>Nhà chính quản lý các yêu cầu nâng cấp và mở khóa các tòa nhà khác.</td>
+            </tr>
+            <tr>
+                <th>Chi phí xây</th>
+                <td>1.500 Ore, 1.000 Energy, 80 Workforce</td>
+            </tr>
+            <tr>
+                <th>Yêu cầu</th>
+                <td>Command Center level 3</td>
+            </tr>
+        </table>
+
+
+    </div>
+    <!-- =================== END NAVAL PORT =================== -->
+
+    <script src="Scripts/script.js"></script>
+</body>
+
+</html>
